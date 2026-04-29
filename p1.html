@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>أهرامات الجيزة</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f2f2f2;
+    direction: rtl;
+}
+
+.header {
+    background-color: #0b3c5d;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* الفيديو */
+.video {
+    margin-top: 20px;
+}
+
+video {
+   
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+
+}
+
+/* الأقسام */
+.section {
+    background: white;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* grid */
+.grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.box {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* الصور */
+.images {
+    display: flex;
+    gap: 10px;
+}
+
+.images img {
+    width: 32%;
+    border-radius: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+أهرامات الجيزة
+</div>
+
+<div class="container">
+
+<!-- فيديو -->
+<div class="video">
+    <video controls>
+        <source src="pyramids.mp4" type="video/mp4">
+    </video>
+</div>
+
+<!-- معلومات -->
+<div class="grid">
+
+    <div class="section box">
+        <h2>نبذة عن الأهرامات</h2>
+        <p>
+        تعتبر أهرامات الجيزة من أشهر المعالم السياحية في مصر،
+        وهي من عجائب الدنيا السبع، وتقع في محافظة الجيزة.
+        </p>
+    </div>
+
+    <div class="section box">
+        <h2>معلومات أساسية</h2>
+        <p>📍 الموقع: الجيزة - مصر</p>
+        <p>📅 تاريخ البناء: 2500 ق.م</p>
+        <p>🕒 مواعيد الزيارة: 8 صباحًا - 5 مساءً</p>
+    </div>
+
+</div>
+
+<!-- الخريطة -->
+<div class="section">
+    <h2>الموقع على الخريطة</h2>
+    <iframe 
+        src="https://www.google.com/maps?q=Giza+Pyramids&output=embed"
+        width="100%" height="300" style="border:0; border-radius:10px;">
+    </iframe>
+</div>
+
+<!-- صور -->
+<div class="section">
+    <h2>صور من المكان</h2>
+    <div class="images">
+        <img src="p1.jpg">
+        <img src="p2.jpg">
+        <img src="p3.jpg">
+    </div>
+</div>
+
+<!-- رجوع -->
+<div style="text-align:center; margin:20px;">
+    <a href="index.html">⬅ رجوع للرئيسية</a>
+</div>
+
+</div>
+
+</body>
+</html>
